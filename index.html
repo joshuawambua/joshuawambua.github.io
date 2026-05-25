@@ -5,7 +5,301 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Joshua Wambua | Electrical & Electronics Engineer</title>
 
-  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+      color: #1a1a2e;
+      background: #f5f5f5;
+    }
+
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #1a1a2e;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .navbar nav ul {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+    }
+
+    .navbar nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .navbar nav a:hover {
+      color: #667eea;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      text-align: center;
+      padding: 8rem 2rem 4rem;
+      margin-top: 0;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+      animation: fadeInUp 0.8s ease 0.2s both;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Sections */
+    .section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+
+    .section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section h2:after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    /* About Section */
+    #about {
+      background: white;
+    }
+
+    #about p {
+      font-size: 1.1rem;
+      max-width: 800px;
+      line-height: 1.8;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .skills-grid div {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .skills-grid div:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    }
+
+    .skills-grid h3 {
+      color: #667eea;
+      margin-bottom: 1rem;
+    }
+
+    .skills-grid ul {
+      list-style: none;
+    }
+
+    .skills-grid li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .skills-grid li:before {
+      content: '⚡';
+      position: absolute;
+      left: 0;
+      color: #764ba2;
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .project-card h3 {
+      color: #1a1a2e;
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+    }
+
+    .project-card p {
+      color: #666;
+      line-height: 1.6;
+    }
+
+    /* Experience Section */
+    #experience {
+      background: white;
+    }
+
+    #experience p {
+      font-size: 1.1rem;
+      max-width: 800px;
+      line-height: 1.8;
+      padding: 1rem;
+      border-left: 4px solid #667eea;
+      background: #f8f9fa;
+      border-radius: 5px;
+    }
+
+    /* Contact Section */
+    #contact {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      text-align: center;
+    }
+
+    #contact h2:after {
+      background: white;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    #contact h2 {
+      text-align: center;
+    }
+
+    #contact p {
+      font-size: 1.1rem;
+      margin: 1rem 0;
+    }
+
+    #contact a {
+      color: white;
+      text-decoration: none;
+      border-bottom: 2px solid rgba(255,255,255,0.3);
+      transition: border-color 0.3s;
+    }
+
+    #contact a:hover {
+      border-bottom-color: white;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      background: #1a1a2e;
+      color: white;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .navbar nav ul {
+        gap: 1rem;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      .section {
+        padding: 2rem 1rem;
+      }
+
+      .skills-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Scroll animations */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
 </head>
 <body>
 
@@ -34,8 +328,8 @@
   </section>
 
   <!-- ABOUT -->
-  <section id="about" class="section">
-    <h2>About</h2>
+  <section id="about" class="section fade-in">
+    <h2>About Me</h2>
     <p>
       Electrical and Electronics Engineering student with hands-on exposure
       to power distribution systems, smart energy metering, and embedded
@@ -46,12 +340,12 @@
   </section>
 
   <!-- SKILLS -->
-  <section id="skills" class="section">
+  <section id="skills" class="section fade-in">
     <h2>Technical Skills</h2>
 
     <div class="skills-grid">
       <div>
-        <h3>Power & Electrical</h3>
+        <h3>💡 Power & Electrical</h3>
         <ul>
           <li>Power distribution systems</li>
           <li>33 kV feeder operations</li>
@@ -61,7 +355,7 @@
       </div>
 
       <div>
-        <h3>Embedded & Hardware</h3>
+        <h3>🔧 Embedded & Hardware</h3>
         <ul>
           <li>Arduino, ESP32</li>
           <li>Sensors (MQ series, PM, temperature)</li>
@@ -71,7 +365,7 @@
       </div>
 
       <div>
-        <h3>Software & Systems</h3>
+        <h3>💻 Software & Systems</h3>
         <ul>
           <li>C / C++</li>
           <li>MicroPython</li>
@@ -83,12 +377,12 @@
   </section>
 
   <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <h2>Projects</h2>
+  <section id="projects" class="section fade-in">
+    <h2>Featured Projects</h2>
 
     <div class="projects-grid">
       <div class="project-card">
-        <h3>Smart Home Automation System</h3>
+        <h3>🏠 Smart Home Automation System</h3>
         <p>
           Designed and implemented an IoT-based smart home system using
           Arduino and ESP32, featuring gas sensing, air quality monitoring,
@@ -97,35 +391,63 @@
       </div>
 
       <div class="project-card">
-        <h3>Smart Energy Metering Exposure</h3>
+        <h3>⚡ Smart Energy Metering Exposure</h3>
         <p>
           Worked with smart energy meters incorporating communication modules
           and SIM-based data transmission for remote monitoring and billing.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>🔌 IoT Power Monitoring System</h3>
+        <p>
+          Developed a real-time power monitoring system using ESP32 and 
+          current sensors, with data visualization via Blynk platform for 
+          remote energy management.
         </p>
       </div>
     </div>
   </section>
 
   <!-- EXPERIENCE -->
-  <section id="experience" class="section">
-    <h2>Experience</h2>
+  <section id="experience" class="section fade-in">
+    <h2>Professional Experience</h2>
     <p>
-      Industrial attachment at Kenya Power and Lighting Company (KPLC),
-      participating in maintenance and inspection of power distribution
-      infrastructure, including rural 33 kV feeders.
+      <strong>🏢 Industrial Attachment | Kenya Power and Lighting Company (KPLC)</strong><br>
+      Participated in maintenance and inspection of power distribution infrastructure, 
+      including rural 33 kV feeders. Gained hands-on experience with transformer maintenance,
+      fault detection, and smart meter installation protocols.
     </p>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section">
-    <h2>Contact</h2>
-    <p>Email: <strong>joshuamuthenya666@gmail.com</strong></p>
-    <p>GitHub: <strong>github.com/JoshuaWambua</strong></p>
+  <section id="contact" class="section fade-in">
+    <h2>Let's Connect</h2>
+    <p>📧 <strong>joshuamuthenya666@gmail.com</strong></p>
+    <p>🐙 <strong><a href="https://github.com/JoshuaWambua" target="_blank">github.com/JoshuaWambua</a></strong></p>
+    <p>🔗 <strong><a href="#" target="_blank">LinkedIn Profile</a></strong></p>
   </section>
 
   <footer class="footer">
-    <p>© 2026 Joshua Wambua</p>
+    <p>© 2026 Joshua Wambua | Electrical & Electronics Engineer</p>
   </footer>
+
+  <script>
+    // Scroll animation observer
+    const fadeElements = document.querySelectorAll('.fade-in');
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    
+    fadeElements.forEach(element => {
+      observer.observe(element);
+    });
+  </script>
 
 </body>
 </html>
