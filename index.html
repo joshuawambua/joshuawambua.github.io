@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Joshua Wambua | Electrical & Electronics Engineer</title>
+  <title>Joshua Wambua | Electrical & Electronics Engineering Technologist</title>
 
   <style>
     * {
@@ -19,12 +20,10 @@
       background: #f5f5f5;
     }
 
-    /* Smooth scrolling */
     html {
       scroll-behavior: smooth;
     }
 
-    /* Navigation Bar */
     .navbar {
       position: fixed;
       top: 0;
@@ -50,8 +49,10 @@
 
     .navbar nav ul {
       display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
       list-style: none;
-      gap: 2rem;
+      gap: 1rem 2rem;
     }
 
     .navbar nav a {
@@ -65,7 +66,6 @@
       color: #667eea;
     }
 
-    /* Hero Section */
     .hero {
       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
       color: white;
@@ -84,7 +84,6 @@
       opacity: 0.95;
     }
 
-    /* Sections */
     .section {
       max-width: 1200px;
       margin: 0 auto;
@@ -108,7 +107,6 @@
       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     }
 
-    /* About Section */
     #about {
       background: white;
     }
@@ -119,7 +117,6 @@
       line-height: 1.8;
     }
 
-    /* Skills Grid */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -162,7 +159,6 @@
       color: #764ba2;
     }
 
-    /* Projects Grid */
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
@@ -227,7 +223,6 @@
       color: #667eea;
     }
 
-    /* Experience Section */
     #experience {
       background: white;
     }
@@ -242,7 +237,10 @@
       border-radius: 5px;
     }
 
-    /* Contact Section */
+    #experience p + p {
+      margin-top: 1.5rem;
+    }
+
     #contact {
       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
       color: white;
@@ -275,7 +273,6 @@
       border-bottom-color: white;
     }
 
-    /* Footer */
     .footer {
       text-align: center;
       padding: 2rem;
@@ -283,7 +280,6 @@
       color: white;
     }
 
-    /* Mobile Responsive */
     @media (max-width: 768px) {
       .navbar {
         flex-direction: column;
@@ -291,7 +287,7 @@
       }
 
       .navbar nav ul {
-        gap: 1rem;
+        gap: 0.75rem 1rem;
       }
 
       .hero h2 {
@@ -309,11 +305,13 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- NAVIGATION -->
   <header class="navbar">
     <h1 class="logo">JW</h1>
+
     <nav>
       <ul>
         <li><a href="#home">Home</a></li>
@@ -330,20 +328,22 @@
   <section id="home" class="hero">
     <h2>Joshua Wambua</h2>
     <p>
-      Electrical & Electronics Engineering Student<br>
-      Power Systems • Embedded Systems • Engineering Software
+      Electrical & Electronics Engineering Technologist<br>
+      Electrical Systems • Generator Technology • Embedded Systems
     </p>
   </section>
 
   <!-- ABOUT -->
   <section id="about" class="section">
     <h2>About Me</h2>
+
     <p>
-      Electrical and Electronics Engineering student with hands-on exposure
-      to power distribution systems, smart energy metering, and embedded
-      system design. Experienced in field operations, laboratory analysis,
-      and software-assisted engineering workflows. Strong interest in
-      systems-level engineering and security-aware computing.
+      Electrical and Electronics Engineering graduate with practical experience
+      in generator installation, servicing, maintenance and commissioning, electrical
+      installations, power distribution systems and fault diagnosis. Experienced with
+      generator control systems, ATS installations, motor control circuits and electrical
+      testing. Also skilled in embedded systems, sensor integration and IoT development,
+      with a strong interest in industrial equipment, automation and reliable power systems.
     </p>
   </section>
 
@@ -352,12 +352,13 @@
     <h2>Technical Skills</h2>
 
     <div class="skills-grid">
+
       <div>
         <h3>Power & Electrical</h3>
         <ul>
           <li>Power distribution systems</li>
-          <li>33 kV feeder operations</li>
-          <li>Smart energy meters</li>
+          <li>11 kV distribution network maintenance</li>
+          <li>Smart meter installation and communication modules</li>
           <li>Electrical measurements</li>
         </ul>
       </div>
@@ -365,9 +366,9 @@
       <div>
         <h3>Embedded & Hardware</h3>
         <ul>
-          <li>Arduino, ESP32</li>
-          <li>Sensors (MQ series, PM, temperature)</li>
-          <li>Motor control & H-bridges</li>
+          <li>ESP32 microcontroller programming</li>
+          <li>Gas, particulate matter and temperature sensors</li>
+          <li>Motor control and star-delta starting systems</li>
           <li>IoT-based automation</li>
         </ul>
       </div>
@@ -377,10 +378,11 @@
         <ul>
           <li>C / C++</li>
           <li>MicroPython</li>
-          <li>MATLAB & Simulink</li>
-          <li>Linux (Kali, Termux)</li>
+          <li>Firebase and web-based IoT monitoring</li>
+          <li>AutoCAD</li>
         </ul>
       </div>
+
     </div>
   </section>
 
@@ -389,73 +391,134 @@
     <h2>Featured Projects</h2>
 
     <div class="projects-grid">
-      <!-- Project 1: Home Automation Reimagined -->
+
       <div class="project-card">
-        <img src="images/home_automation.jpg" alt="Home Automation Reimagined" class="project-image">
+        <img
+          src="images/iot_air_quality.jpeg"
+          alt="ESP32-based IoT air quality monitoring system"
+          class="project-image"
+        >
+
         <div class="project-content">
-          <h3>Home Automation Reimagined</h3>
-          <div class="project-category">IoT | Embedded Systems | Smart Home</div>
+          <h3>IoT-Based Air Quality Monitoring System</h3>
+
+          <div class="project-category">
+            Embedded Systems | Environmental Monitoring | Machine Learning
+          </div>
+
           <p>
-            A complete reimagining of home automation featuring voice control, 
-            gesture recognition, and predictive learning. The system integrates 
-            multiple sensors including gas, temperature, humidity, and motion 
-            detection with ESP32 as the central hub.
+            Designed and developed an ESP32-based air quality monitoring system
+            integrating temperature and humidity, particulate matter, and gas sensors.
+            Implemented embedded data acquisition, Firebase cloud data storage,
+            machine-learning techniques for air-quality prediction and anomaly detection,
+            relay-controlled ventilation actuation, and a web dashboard for real-time
+            monitoring and visualization.
           </p>
+
           <div class="project-tech">
             <span class="tech-tag">ESP32</span>
-            <span class="tech-tag">Arduino</span>
-            <span class="tech-tag">Sensors</span>
-            <span class="tech-tag">IoT</span>
-            <span class="tech-tag">MQTT</span>
+            <span class="tech-tag">DHT11</span>
+            <span class="tech-tag">MQ2 / MQ7 / MQ8</span>
+            <span class="tech-tag">SDS011</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">Machine Learning</span>
+          </div>
+
+          <div class="project-tech">
+            <a
+              href="https://github.com/joshuawambua/project_IOT"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View source code</a>
+
+            <a
+              href="https://joshuawambua.github.io/ecosphere1/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View monitoring dashboard</a>
           </div>
         </div>
       </div>
 
-      <!-- Project 2: IoT Based Air Quality Monitoring System -->
-      <div class="project-card">
-        <img src="images/iot_air_quality.jpeg" alt="IoT Based Air Quality Monitoring System" class="project-image">
-        <div class="project-content">
-          <h3>IoT Based Air Quality Monitoring System</h3>
-          <div class="project-category">Environmental Monitoring | IoT | Sensors</div>
-          <p>
-            Real-time air quality monitoring system using MQ series sensors 
-            (MQ-135 for CO2, MQ-7 for CO) and particulate matter sensors. 
-            The system measures air quality index (AQI), detects harmful gases, 
-            and sends alerts via SMS and mobile notifications.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">MQ-135</span>
-            <span class="tech-tag">MQ-7</span>
-            <span class="tech-tag">ESP8266</span>
-            <span class="tech-tag">Blynk</span>
-            <span class="tech-tag">SMS Alerts</span>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
   <!-- EXPERIENCE -->
   <section id="experience" class="section">
     <h2>Professional Experience</h2>
+
     <p>
-      <strong>Industrial Attachment | Kenya Power and Lighting Company (KPLC)</strong><br>
-      Participated in maintenance and inspection of power distribution infrastructure, 
-      including rural 33 kV feeders. Gained hands-on experience with transformer maintenance,
-      fault detection, and smart meter installation protocols.
+      <strong>Electrical Technician Trainee | Generac Engineering Limited</strong><br>
+      <strong>May 2026 – October 2026</strong><br>
+
+      Installed, serviced, maintained and commissioned diesel generator sets.
+      Performed preventive and corrective maintenance, including engine oil,
+      oil filter and air cleaner replacement. Installed and terminated single-phase
+      and three-phase generator systems, ATS and manual changeover systems.
+      Configured Deep Sea Electronics (DSE) controllers and carried out electrical
+      checks, including voltage, current, frequency and phase sequence measurements.
+      Diagnosed generator electrical and control-system faults and worked on
+      star-delta motor starting circuits, protection systems, contactors, circuit
+      breakers and distribution boards. Handled field maintenance, emergency
+      call-outs and generator troubleshooting.
+    </p>
+
+    <p>
+      <strong>Industrial Attachment Trainee | Kenya Power and Lighting Company (KPLC)</strong><br>
+      <strong>May 2025 – July 2025</strong><br>
+
+      Performed maintenance activities on high-voltage and low-voltage distribution
+      networks, including 11 kV distribution lines and associated equipment.
+      Carried out tree clearance along power lines, diagnosed and restored
+      low-voltage supply faults, and worked with transformer protection equipment
+      and surge arresters. Installed smart meters and integrated communication
+      modules for remote meter reading and monitoring.
+    </p>
+
+    <p>
+      <strong>Electrician | Residential Electrical Installations</strong><br>
+      <strong>May 2024 – August 2024</strong><br>
+
+      Carried out residential electrical installation work.
     </p>
   </section>
 
   <!-- CONTACT -->
   <section id="contact" class="section">
     <h2>Let's Connect</h2>
-    <p><strong>Email:</strong> joshuamuthenya666@gmail.com</p>
-    <p><strong>GitHub:</strong> <a href="https://github.com/JoshuaWambua" target="_blank">github.com/JoshuaWambua</a></p>
-    <p><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/joshuawambua</a></p>
+
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:joshuamuthenya123@gmail.com">
+        joshuamuthenya123@gmail.com
+      </a>
+    </p>
+
+    <p>
+      <strong>GitHub:</strong>
+      <a
+        href="https://github.com/joshuawambua"
+        target="_blank"
+        rel="noopener noreferrer"
+      >github.com/joshuawambua</a>
+    </p>
+
+    <p>
+      <strong>LinkedIn:</strong>
+      <a
+        href="https://www.linkedin.com/in/joshua-wambua-1a0196313/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >linkedin.com/in/joshua-wambua-1a0196313</a>
+    </p>
   </section>
 
+  <!-- FOOTER -->
   <footer class="footer">
-    <p>© 2026 Joshua Wambua | Electrical & Electronics Engineer</p>
+    <p>
+      © 2026 Joshua Wambua |
+      Electrical & Electronics Engineering Technologist
+    </p>
   </footer>
 
 </body>
